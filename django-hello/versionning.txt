@@ -1,22 +1,23 @@
 Numéro de version: V1.0.0
 Auteur: ROMEO YOTA
 Date: 21/10/2025
-Type de livraison : test fomation
+Type de livraison : test formation
 Contenu de la livraison:
 Liste des programmes : https://trello.com/c/5P5n9CCT/59-formation-dev-partie-2-python-django-vs-code-github 
 
 Coté web
 
-    Fichier modifier:
-       modifié :         src/components/audit_db/subcomponent/inference_prediction.jsx
-           - Livraison
-
-
+    Fichiers modifiés:
+       - mon-site_django\django-hello\versionning.txt
+           - Mise à jour du fichier de versioning
+       - templates/hello/index.html
+           - Ajout liste des tâches
+       - hello/views.py
+           - Ajout logique pour les tâches
         
-    Fichier Ajouté :
-        - 
-        -
+    Fichiers Ajoutés:
+        - .gitignore
+        - hello/forms.py
         
-    Fichier Supprimer:
-        -
-
+    Fichiers Supprimés:
+        - Aucun
