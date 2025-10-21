@@ -3,7 +3,7 @@ Auteur: ROMEO YOTA
 Date: 21/10/2025
 Type de livraison : test fomation
 Contenu de la livraison:
-Liste des programmes : https://trello.com/c/4hP9JcbF/4676-pr%C3%A9dictioin-dinf%C3%A9rence
+Liste des programmes : https://trello.com/c/5P5n9CCT/59-formation-dev-partie-2-python-django-vs-code-github 
 
 Coté web
 
