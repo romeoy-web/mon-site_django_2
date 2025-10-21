@@ -1,0 +1,22 @@
+Numéro de version: V1.0.0
+Auteur: ROMEO YOTA
+Date: 21/10/2025
+Type de livraison : test fomation
+Contenu de la livraison:
+Liste des programmes : https://trello.com/c/4hP9JcbF/4676-pr%C3%A9dictioin-dinf%C3%A9rence
+
+Coté web
+
+    Fichier modifier:
+       modifié :         src/components/audit_db/subcomponent/inference_prediction.jsx
+           - Livraison
+
+
+        
+    Fichier Ajouté :
+        - 
+        -
+        
+    Fichier Supprimer:
+        -
+
