@@ -1,0 +1,226 @@
+// ...existing code...
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+.pytest_cache/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+# Remarque : ne pas ignorer les migrations d'app (migrations/*.py sauf __init__.py si vous voulez versionner)
+
+# Environment and secrets
+.env
+.env.*
+.env.local
+.env.*.local
+.secret
+secrets.json
+
+# Virtual environments
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+.venv/
+
+# Pyenv / pipenv / poetry
+.python-version
+Pipfile.lock
+poetry.lock
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Editor backups and system files
+*~
+*.swp
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Static build artifacts
+build/
+dist/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite3
+
+# Caches and type checkers
+.mypy_cache/
+.pyre/
+.pytype/
+.typings/
+
+# Celery
+celerybeat-schedule
+
+# Misc
+coverage.xml
+.cache/
+```// filepath: c:\Users\H2A-PC\mon-site_django\django-hello\.gitignore
+// ...existing code...
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+.pytest_cache/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+# Remarque : ne pas ignorer les migrations d'app (migrations/*.py sauf __init__.py si vous voulez versionner)
+
+# Environment and secrets
+.env
+.env.*
+.env.local
+.env.*.local
+.secret
+secrets.json
+
+# Virtual environments
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+.venv/
+
+# Pyenv / pipenv / poetry
+.python-version
+Pipfile.lock
+poetry.lock
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Editor backups and system files
+*~
+*.swp
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Static build artifacts
+build/
+dist/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite3
+
+# Caches and type checkers
+.mypy_cache/
+.pyre/
+.pytype/
+.typings/
+
+# Celery
+celerybeat-schedule
+
+# Misc
+coverage.xml

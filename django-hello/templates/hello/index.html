@@ -1,0 +1,25 @@
+
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Page accueil</title>
+  </head>
+  <body>
+    <h1>{{ message }}</h1>
+    <p>Date du jour : {{ today|date:"d/m/Y" }}</p>
+
+    <h2>Entrez votre nom</h2>
+    <form method="post">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit">Envoyer</button>
+    </form>
+
+    {% if form.errors %}
+      <div style="color: red;">
+        <p>Veuillez corriger les erreurs ci-dessus.</p>
+      </div>
+    {% endif %}
+  </body>
+</html>
